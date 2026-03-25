@@ -39,8 +39,8 @@ def desenha_triangulo(x,y,tamanho,color):
     t.end_fill()
 
 color = textinput("Escolhar a cor", "Digite a cor desejada:")
-x= randint(100, 300)
-y= randint(100, 300)
+x= randint(50, 150)
+y= randint(50,150)
 desenha_triangulo(x,y,100,color)
 
 
@@ -59,8 +59,8 @@ def desenha_paralelogramo(x,y,tamanho,color):
     t.end_fill()
 
 color = textinput("Escolhar a cor", "Digite a cor desejada:")
-x = randint(-200, 0)
-y = randint(100, 300)
+x = randint(-250, -150)
+y = randint(50, 150)
 desenha_paralelogramo(x,y,100,color)
 
 
@@ -77,9 +77,9 @@ def desenha_octogono(x,y,tamanho,color):
     t.end_fill()
 
 color = textinput("Escolhar a cor", "Digite a cor desejada:")
-x = randint(100, 300)
-y = randint(100, 300)
-desenha_octogono(x,y,100,color)
+x = randint(-250, -150)
+y = randint(-150, -50)
+desenha_octogono(x,y,50,color)
 
 
 def desenha_hexagono(x,y,tamanho,color):
@@ -95,15 +95,11 @@ def desenha_hexagono(x,y,tamanho,color):
     t.end_fill()  
 
 color = textinput("Escolhar a cor", "Digite a cor desejada:")
-x = randint(100, 300)
-y = randint(100, 300)
-desenha_hexagono(x,y,100,color)
+x = randint(50, 150)
+y = randint(-250, -150)
+desenha_hexagono(x,y,50,color)
 
 
-
-
-
-  
 
 
 
